@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            margin: 0;
+            font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            background: #f0f2f5;
+        
+        }
+        .dashboard{
+            display: grid;
+            grid-template-areas:
+             "header header"
+             "nav nav"
+             "profile marks"
+             "assignments notices"
+             "footer footer";
+             grid-template-columns: 1fr 2fr;
+             grid-template-rows: 64px 48px auto auto 56px;
+             gap: 16px;
+             padding: 20px;
+             max-width: 1100px;
+             margin: 0 auto;
+             align-items: stretch;
+            }
+            .dashboard > div {
+                background: #fff;
+                border-radius: 12px;
+                box-shadow: 0px 0px 8px rgba(160, 158, 158, 0.786);
+            }
+            .bar {
+                height: 100%;
+                display: flex;
+                align-items: center;
+                padding: 0 20px;
+                border-radius: 12px;
+            }
+            .header {
+                grid-area: header;
+                background: transparent;
+                padding: 0;
+            }
+            .header .bar{
+            background: linear-gradient(90deg, #4caf50, #2e7d32);
+            color: #fff;
+            justify-content: center;
+            font-weight: 700;
+            letter-spacing: .5px;
+            }
+            .nav{
+              grid-area: nav;
+              background: transparent;
+              padding: 0;
+            }
+            .nav .bar{
+              background: #333;
+              justify-content: center;
+              gap: 24px;
+            }
+            .nav .bar a{
+              display: inline-block;
+              color: white;
+              text-decoration: none;
+              padding: 10px;
+              margin: 5px;
+              border-radius: 5px;
+              transition: background 0.3s;
+            }
+            .nav .bar a:hover{
+            background-color:rgb(85, 81, 79);
+            }
+            .nav a{
+              color: #fff;
+              text-decoration: none;
+              padding: 8px 14px;
+              border-radius: 8px;
+            }
+            .profile{
+              grid-area: profile;
+              background: #ffedef;
+              padding: 15px;
+            }
+            .marks{
+              grid-area: marks;
+              background: #d6ebd6;
+              padding: 15px;
+            }
+            .assignments{
+              grid-area: assignments;
+              background: #ffedef;
+              padding: 15px;
+            }
+            .notices{
+              grid-area: notices;
+              background: #ffedef;
+              padding: 15px;
+            }
+            .footer{
+              text-align: center;
+              grid-area: footer;
+              background: #ffedef;
+              padding: 15px;
+            }
+    </style>
+</head>
+<body>
+    
+
+
+<div class="dashboard">
+  <!-- Header -->
+  <div class="header">
+    <div class="bar">NASC College — Student Dashboard</div>
+  </div>
+
+  <!-- Menu -->
+  <div class="nav">
+    <nav class="bar">
+      <a href="#">Home</a>
+      <a href="#">Subjects</a>
+      <a href="#">Exams</a>
+      <a href="#">Assignments</a>
+      <a href="#">Contact</a>
+    </nav>
+  </div>
+
+  <!-- Content -->
+  <div class="profile">
+    <h3>Student Profile</h3>
+    <p><b>Name:</b> SRINITHI P</p>
+    <p><b>Class:</b> B.Sc IT</p>
+    <p><b>Roll No:</b> 046</p>
+  </div>
+
+  <div class="marks">
+    <h3>Marks</h3>
+    <table>
+      <tr><th>Subject</th><th>Marks</th></tr>
+      <tr><td>Maths</td><td>95</td></tr>
+      <tr><td>Science</td><td>90</td></tr>
+      <tr><td>English</td><td>92</td></tr>
+    </table>
+  </div>
+
+  <div class="assignments">
+    <h3>Assignments</h3>
+    <ul>
+      <li>Submit Project by Aug 25</li>
+      <li>Lab Report due next week</li>
+      <li>Group PPT Presentation — Sep 1</li>
+    </ul>
+  </div>
+
+  <div class="notices">
+    <h3>Notices</h3>
+    <ul>
+      <li>Holiday on Aug 20</li>
+      <li>Sports Day on Aug 28</li>
+      <li>Internal Exam starts Sep 5</li>
+    </ul>
+  </div>
+
+  <div class="footer">
+    © 2025 NASC College
+  </div>
+  
+</div>
+</body>
+</html>
